@@ -1,0 +1,6 @@
+[submodule "subs/oriz-kit"]
+	path = subs/oriz-kit
+	url = https://github.com/chirag127/oriz-kit.git
+[submodule "subs/oriz-status"]
+	path = subs/oriz-status
+	url = https://github.com/chirag127/oriz-status.git
